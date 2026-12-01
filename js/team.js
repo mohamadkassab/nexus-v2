@@ -128,7 +128,7 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
   },
   {
     name: "Jayadev Kalliat",
-    role: "Director of Operations",
+    role: "Director of Project Operations",
     image: "src/teams/jayadev.webp",
     bio: `
     With a background in mechanical engineering and over 17 years of experience across the GCC, 
@@ -185,7 +185,7 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
   },
   {
     name: "Hasnae El Horma",
-    role: "Supply Chain Manager",
+    role: "Business Operations Manager",
     image: "src/teams/hasnae.webp",
     bio: `Holding a postgraduate degree in Tourism Management, Hasnae brings over nine years of experience across tourism, 
     hospitality, kitchen equipment manufacturing, and supply chain operations. 
@@ -206,7 +206,7 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
   },
   {
     name: "Beatrice Trevisan",
-    role: "Brand Manager",
+    role: "Brand Director",
     image: "src/teams/beatrice.webp",
     bio: `With over ten years of experience across leading industry brands, Beatrice has developed a 
     strong foundation in business development with a focus on the Middle Eastern market. 
@@ -230,14 +230,6 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
     growth and market presence.
     </p>
     `
-  },
-  {
-    name: "Katerina Moroz",
-    role: "Business Development Manager",
-    image: "src/teams/katerina.webp",
-    bio: `With over ten years of experience in hospitality and the commercial kitchen industry, Katerina 
-    specializes in business development and client relations, contributing to strategic partnerships, 
-    market expansion, and operational excellence across the UAE.`
   },
   {
     name: "Ali Anouty",
@@ -287,28 +279,6 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
     regulatory compliance, talent development, and people-focused leadership`
   },
   {
-    name: "Abed Kawahaty",
-    role: "Export Manager",
-    image: "src/teams/abed.webp",
-    bio: `Holding a BA in International Hospitality and over 20 years of experience, Abed specializes in 
-    sales and business development, supporting Nexus Kitchen Group’s growth and market 
-    leadership across the GCC.`
-  },
-  {
-    name: "Jasmin D.Ronquillo",
-    role: "Commercial Support Manager",
-    image: "src/teams/jasmin.webp",
-    bio: `As a detail-driven commercial support professional, Jasmin strengthens documentation, 
-    reporting discipline, and workflow efficiency. 
-               <div class="bio-divider"> </div>
-    <p>
-    She supports sales and project teams by 
-    maintaining strong client relationships, improving data accuracy, and ensuring smooth revenue 
-    operations.
-     </p>
-    `
-  },
-  {
     name: "Khasim Hussain",
     role: "Technical Manager",
     image: "src/teams/khasim.webp",
@@ -322,35 +292,8 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
     `
   },
   {
-    name: "Perly Massaad",
-    role: "Digital Marketing Executive",
-    image: "src/teams/perly.webp",
-    bio: `With over ten years of experience in graphic design and marketing, Perly manages digital content 
-    and social media initiatives. 
-                   <div class="bio-divider"> </div>
-    <p>
-    Her work enhances brand visibility, engagement, and creative 
-    consistency across platforms and campaigns.
-      </p>
-    `
-  },
-  {
-    name: "Tawfiq Suleiman",
-    role: "Aftersales Service Manager",
-    image: "src/teams/tawfiq.webp",
-    bio: `With over five years of experience in refrigeration and catering equipment manufacturing,
-     installation, and maintenance, Tawfiq brings a strong technical foundation to his role.
-     
-                        <div class="bio-divider"> </div>
-    <p>
-     Holding a BSc in Mechanical Engineering and an MSc in HVAC/R, 
-     he oversees production coordination and after-sales services, 
-     ensuring reliability, efficiency, and long-term equipment performance.
-      </p>`
-  },
-  {
     name: "Ganesh Raja",
-    role: "R&D Executive",
+    role: "Production in Charge",
     image: "src/teams/ganesh.webp",
     bio: `With over 14 years of experience in commercial kitchen equipment fabrication, Ganesh 
     specializes in product research, development, and optimization. 
@@ -362,42 +305,12 @@ Known for his unique operations led approach, backed by 250 restaurant openings,
     `
   },
   {
-    name: "Clara Dagher",
-    role: "Product Engineer",
-    image: "src/teams/clara.webp",
-    bio: `With a background in industrial engineering, Clara brings strong technical expertise to her role as 
-    Product Engineer. 
-               <div class="bio-divider"> </div>
-    <p>
-    She supports operations through accurate cost analysis, project evaluation, 
-    and solution development, contributing to operational efficiency and informed decision-making 
-    across projects.
-      </p>
-    `
-  },
-  {
     name: "Francis Prable",
     role: "Estimation Manager",
     image: "src/teams/francis.webp",
     bio: `A mechanical engineer with over ten years of experience in the foodservice industry, Francis 
     specializes in tender estimation, procurement coordination, and multi-brand project execution 
     across the GCC region.`
-  },
-  {
-    name: "Jayadeep Kalliat",
-    role: "Project Manager",
-    image: "src/teams/jayadeep.webp",
-    bio: `A mechanical engineering professional with over seven years of experience in the commercial 
-    refrigeration sector, Jayadeep specializes in operations and project management, delivering 
-    customer-focused solutions and ensuring efficient execution across complex technical projects.`
-  },
-  {
-    name: "Muhammed Nafih",
-    role: "Accounting Manager",
-    image: "src/teams/nafih.webp",
-    bio: `A Certified Management Accountant with eight years of experience in FP&A and cost accounting, 
-    Nafih supports budgeting, forecasting, financial controls, and analysis, providing actionable 
-    insights that strengthen profitability, cash flow, and strategic decision-making.`
   },
   {
     name: "Matej Zupančič",
